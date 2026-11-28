@@ -1,46 +1,67 @@
 # Thomas Mooney
 
-**Scroll-driven 3D, generative geometry, and small tools that people actually use.**
+**I build scroll-driven 3D and interactive front ends in Three.js, WebGPU, TypeScript and Astro.** Every project below is deployed and live, not just a repo.
 
-I'm a front-end developer and English teacher. I build interactive pieces in Three.js (including the new WebGPU renderer), computational geometry studies, and the apps and site my students learn from. Most of it is TypeScript, and every project below is deployed and live, not just a repo.
+**Hire me:** I take freelance work on front-end builds in React, Next.js and Astro, scrollytelling pages, interactive 3D for museums and cultural organizations, and generative pattern work. Email [thomasmmooney@yahoo.com](mailto:thomasmmooney@yahoo.com).
 
-**Open to freelance projects:** front-end builds in React, Next.js and Astro, scrollytelling pages, interactive 3D for museums and cultural organizations, and generative pattern work. Email [thomasmmooney@yahoo.com](mailto:thomasmmooney@yahoo.com).
+## Featured projects
 
-<p align="center">
-  <a href="https://jameel7007.github.io/endless-rose/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/endless-rose.jpg" alt="Endless Rose: a zellige rose laid in the dome" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/rosette/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/rosette.jpg" alt="Rosette in Tesserae: a finished zellige panel" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/muqarnas/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/muqarnas.jpg" alt="Muqarnas: the finished vault seen from below" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/zellige-configurator/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/zellige-configurator.jpg" alt="Zellige Configurator: a panel hung on a wall in evening light" width="23.5%" /></a>
-  <br />
-  <a href="https://jameel7007.github.io/order-in-space/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/order-in-space.jpg" alt="Order in Space: a semi-regular solid drawn from one point" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/misbaha/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/misbaha.jpg" alt="Misbaḥa: amber beads over a walnut rod" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/from-the-point-site/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/from-the-point.jpg" alt="From the Point: the twelvefold pattern in gold" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/masters-of-design-geometry-study/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/masters-of-the-design.jpg" alt="Masters of the Design: the Enneagram drawn from nine points" width="23.5%" /></a>
-</p>
+<!-- TODO: record a GIF for each project, save it as assets/<repo>.gif, and swap it in for the still image. -->
 
-## 3D and geometry
+### Zellige Configurator
+<a href="https://jameel7007.github.io/zellige-configurator/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/zellige-configurator.jpg" alt="Zellige Configurator: a panel hung on a wall in evening light" width="420" /></a><!-- TODO: assets/zellige-configurator.gif -->
 
-| Project | What it is | Built with | |
-| --- | --- | --- | --- |
-| [Zellige Configurator](https://github.com/Jameel7007/zellige-configurator) | Design a zellige panel and take it to a workshop: choose the centerpiece, size and glazes, see it on a wall or in a floor under a movable sun, and get the tile count, a spec sheet and a real-size cut plan (SVG and DXF). Built on Rosette's pattern engine. | TypeScript, React, Three.js, Vite | [Live](https://jameel7007.github.io/zellige-configurator/) |
-| [Muqarnas](https://github.com/Jameel7007/muqarnas) | A computational reconstruction of a thirteenth-century muqarnas vault from its two-dimensional plan. Exact ℚ(√2) geometry, a construction plan, a watertight mesh, and a real-time scroll-driven render. | TypeScript, Three.js, WebGPU | [Live](https://jameel7007.github.io/muqarnas/) |
-| [Rosette in Tesserae](https://github.com/Jameel7007/rosette) | A Moroccan zellige panel laid piece by piece: Hankin-method strapwork, 10,209 cut tiles dropped by a vertex shader, and frame-exact MP4 export. | JavaScript, Three.js, GLSL, WebCodecs | [Live](https://jameel7007.github.io/rosette/) |
-| [Order in Space](https://github.com/Jameel7007/order-in-space) | A geometry-first, scroll-driven study of polyhedral construction. A pure-TypeScript kernel generates the Platonic and Archimedean solids and FCC sphere packings, independent of any renderer. | TypeScript, Three.js | [Live](https://jameel7007.github.io/order-in-space/) |
-| [Misbaḥa](https://github.com/Jameel7007/misbaha) | A 3D strand of prayer beads you count with. Ninety-nine beads simulated with hand-written position-based physics, a prayer rug in natural dyes, and a color system checked on the rendered pixels. | JavaScript, Three.js, Vite | [Live](https://jameel7007.github.io/misbaha/) |
-| [Endless Rose](https://github.com/Jameel7007/endless-rose) | An endless prayer hall for dhikr: walk a T-plan hypostyle one bay per count, lit by the real day where you are, with a new zellige rose laid in the dome every round. | JavaScript, Three.js, GLSL, Vite | [Live](https://jameel7007.github.io/endless-rose/) |
-| [From the Point](https://github.com/Jameel7007/from-the-point-site) | A scroll-driven Islamic sacred geometry drawing, constructed from a single point. | Three.js | [Live](https://jameel7007.github.io/from-the-point-site/) |
-| [Masters of the Design](https://github.com/Jameel7007/masters-of-design-geometry-study) | An interactive study of a mathematically generated Sufi Enneagram as a field for eleven Naqshbandi principles. | TypeScript | [Live](https://jameel7007.github.io/masters-of-design-geometry-study/) |
+Design a zellige panel and take it to a workshop: pick the centerpiece, size and glazes, see it under a movable sun, and get the tile count, a spec sheet and a real-size cut plan.
+[Live demo](https://jameel7007.github.io/zellige-configurator/) · [Code](https://github.com/Jameel7007/zellige-configurator)
 
-## Tools for teaching
+### Muqarnas
+<a href="https://jameel7007.github.io/muqarnas/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/muqarnas.jpg" alt="Muqarnas: the finished vault seen from below" width="420" /></a><!-- TODO: assets/muqarnas.gif -->
 
-| Project | What it is | Built with | |
-| --- | --- | --- | --- |
-| [Lesson Error Tracker](https://github.com/Jameel7007/error-tracker) | A local-first app for language tutors. Log what a student said and the correction, and it ranks each student's recurring errors as persistent, improving, or new. | React, TypeScript, Vite, Vitest | [Live](https://jameel7007.github.io/error-tracker/) |
-| [Thomas's Classroom](https://thomasclassroom.com/) | The site my students learn from: a complete A0 to C1 English curriculum for adult learners, 114 lessons, with method and booking pages. | Astro | [Live](https://thomasclassroom.com/) |
+A thirteenth-century muqarnas vault reconstructed from its two-dimensional plan with exact geometry, then rendered in real time as you scroll (Three.js, WebGPU).
+[Live demo](https://jameel7007.github.io/muqarnas/) · [Code](https://github.com/Jameel7007/muqarnas)
+
+### Rosette in Tesserae
+<a href="https://jameel7007.github.io/rosette/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/rosette.jpg" alt="Rosette in Tesserae: a finished zellige panel" width="420" /></a><!-- TODO: assets/rosette.gif -->
+
+A Moroccan zellige panel laid piece by piece: 10,209 cut tiles dropped by a vertex shader, with frame-exact MP4 export.
+[Live demo](https://jameel7007.github.io/rosette/) · [Code](https://github.com/Jameel7007/rosette)
+
+### Order in Space
+<a href="https://jameel7007.github.io/order-in-space/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/order-in-space.jpg" alt="Order in Space: a semi-regular solid drawn from one point" width="420" /></a><!-- TODO: assets/order-in-space.gif -->
+
+A scroll-driven study of polyhedral construction, driven by a pure TypeScript geometry kernel that is independent of any renderer.
+[Live demo](https://jameel7007.github.io/order-in-space/) · [Code](https://github.com/Jameel7007/order-in-space)
+
+### Misbaḥa
+<a href="https://jameel7007.github.io/misbaha/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/misbaha.jpg" alt="Misbaḥa: amber beads over a walnut rod" width="420" /></a><!-- TODO: assets/misbaha.gif -->
+
+A 3D strand of ninety-nine prayer beads you count with, simulated with hand-written position-based physics.
+[Live demo](https://jameel7007.github.io/misbaha/) · [Code](https://github.com/Jameel7007/misbaha)
+
+### Lesson Error Tracker
+<!-- TODO: assets/error-tracker.gif (no image yet) -->
+
+A local-first React app for language tutors that logs corrections and ranks each student's recurring errors as persistent, improving or new.
+[Live demo](https://jameel7007.github.io/error-tracker/) · [Code](https://github.com/Jameel7007/error-tracker)
+
+**More live work:** [Endless Rose](https://jameel7007.github.io/endless-rose/), [Al-Fātiḥah v2](https://jameel7007.github.io/fatihah-v2/), [Mashrabiya Light](https://jameel7007.github.io/mashrabiya-light/), [From the Point](https://jameel7007.github.io/from-the-point-site/), [Masters of the Design](https://jameel7007.github.io/masters-of-design-geometry-study/).
+
+## Tech I use
+
+TypeScript · Three.js (WebGL and WebGPU) · GLSL · React · Astro · Vite · Vitest · GitHub Actions
 
 ## How I work
 
-- Domain logic stays pure and separate from the UI, so it can be tested without a browser. That is where most of my tests live.
+- Domain logic stays pure and separate from the UI, so it can be tested without a browser.
 - Scroll-driven pieces are a pure function of scroll position, so they run backwards exactly and never drift.
-- Everything deploys automatically from `main`. The application projects also run typecheck, tests, and build in CI before they ship.
-- READMEs explain why a design decision was made, including the ones I got wrong first.
+- Everything deploys automatically from `main`. The application projects run typecheck, tests and build in CI first.
+
+## Availability
+
+US citizen, authorized to work in the US. Remote, on US Central time.
+
+## Links
+
+- [thomasclassroom.com](https://thomasclassroom.com/): the Astro site my English students learn from, a full A0 to C1 curriculum.
+- Fiverr: <!-- TODO: add Fiverr profile link -->
+- Email: [thomasmmooney@yahoo.com](mailto:thomasmmooney@yahoo.com)
