@@ -2,6 +2,8 @@
 
 **Scroll-driven 3D, generative geometry, and small tools that people actually use.**
 
+**Portfolio:** [jameel7007.github.io](https://jameel7007.github.io/), where every public repository is a planet you fly past as you scroll.
+
 I'm a front-end developer and English teacher (nearly 2,000 one-to-one lessons on Preply). I build interactive pieces in Three.js (including the new WebGPU renderer), computational geometry studies, and the apps and site my students learn from. Most of it is TypeScript, and every project below is deployed and live, not just a repo.
 
 **Open to freelance projects:** front-end builds in React, Next.js and Astro, scrollytelling pages, interactive 3D for museums and cultural organizations, and generative pattern work. Email [thomasmmooney@yahoo.com](mailto:thomasmmooney@yahoo.com).
