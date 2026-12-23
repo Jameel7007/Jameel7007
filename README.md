@@ -2,9 +2,9 @@
 
 **Scroll-driven 3D, generative geometry, and small tools that people actually use.**
 
-**Portfolio:** [jameel7007.github.io](https://jameel7007.github.io/), where every public repository is a planet you fly past as you scroll.
+**Portfolio:** [The setting-out](https://jameel7007.github.io/portfolio-2/), a page that sets itself out the way a zellige floor is laid: one point, a compass circle, a grid, then the glazed pieces, all constructed live in code.
 
-**Second portfolio:** [The setting-out](https://jameel7007.github.io/portfolio-2/), a page that sets itself out the way a zellige floor is laid: one point, a compass circle, a grid, then the glazed pieces, all constructed live in code.
+**Second portfolio:** [jameel7007.github.io](https://jameel7007.github.io/), where every public repository is a planet you fly past as you scroll.
 
 I'm a front-end developer and English teacher (nearly 2,000 one-to-one lessons on Preply). I build interactive pieces in Three.js (including the new WebGPU renderer), computational geometry studies, and the apps and site my students learn from. Most of it is TypeScript, and every project below is deployed and live, not just a repo.
 
