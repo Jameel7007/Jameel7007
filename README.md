@@ -13,15 +13,17 @@ I'm a front-end developer and English teacher (nearly 2,000 one-to-one lessons o
 US citizen, authorized to work in the US. Remote, on US Central time.
 
 <p align="center">
-  <a href="https://jameel7007.github.io/endless-rose/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/endless-rose.jpg" alt="Endless Rose: a zellige rose laid in the dome" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/rosette/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/rosette.jpg" alt="Rosette in Tesserae: a finished zellige panel" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/muqarnas/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/muqarnas.jpg" alt="Muqarnas: the finished vault seen from below" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/zellige-configurator/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/zellige-configurator.jpg" alt="Zellige Configurator: a panel hung on a wall in evening light" width="23.5%" /></a>
+  <a href="https://jameel7007.github.io/endless-rose/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/endless-rose.jpg" alt="Endless Rose: a zellige rose laid in the dome" width="31.5%" /></a>
+  <a href="https://jameel7007.github.io/rosette/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/rosette.jpg" alt="Rosette in Tesserae: a finished zellige panel" width="31.5%" /></a>
+  <a href="https://jameel7007.github.io/muqarnas/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/muqarnas.jpg" alt="Muqarnas: the finished vault seen from below" width="31.5%" /></a>
   <br />
-  <a href="https://jameel7007.github.io/order-in-space/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/order-in-space.jpg" alt="Order in Space: a semi-regular solid drawn from one point" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/misbaha/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/misbaha.jpg" alt="Misbaḥa: amber beads over a walnut rod" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/from-the-point-site/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/from-the-point.jpg" alt="From the Point: the twelvefold pattern in gold" width="23.5%" /></a>
-  <a href="https://jameel7007.github.io/masters-of-design-geometry-study/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/masters-of-the-design.jpg" alt="Masters of the Design: the Enneagram drawn from nine points" width="23.5%" /></a>
+  <a href="https://jameel7007.github.io/zellige-configurator/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/zellige-configurator.jpg" alt="Zellige Configurator: a panel hung on a wall in evening light" width="31.5%" /></a>
+  <a href="https://jameel7007.github.io/sufi-enneagram/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/sufi-enneagram.jpg" alt="The Sufi Enneagram: a folding brass instrument inlaid with silver, copper and gold, in noon sunlight" width="31.5%" /></a>
+  <a href="https://jameel7007.github.io/order-in-space/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/order-in-space.jpg" alt="Order in Space: a semi-regular solid drawn from one point" width="31.5%" /></a>
+  <br />
+  <a href="https://jameel7007.github.io/misbaha/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/misbaha.jpg" alt="Misbaḥa: amber beads over a walnut rod" width="31.5%" /></a>
+  <a href="https://jameel7007.github.io/from-the-point-site/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/from-the-point.jpg" alt="From the Point: the twelvefold pattern in gold" width="31.5%" /></a>
+  <a href="https://jameel7007.github.io/masters-of-design-geometry-study/"><img src="https://raw.githubusercontent.com/Jameel7007/Jameel7007/main/gallery/masters-of-the-design.jpg" alt="Masters of the Design: the Enneagram drawn from nine points" width="31.5%" /></a>
 </p>
 
 ## 3D and geometry
